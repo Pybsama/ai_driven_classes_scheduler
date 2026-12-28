@@ -20,7 +20,8 @@ each change before it is applied.
 [Architecture](#architecture) ·
 [Testing](#testing) ·
 [Known limits](#known-limits) ·
-[Contributing](#contributing)
+[Contributing](#contributing) ·
+[License](#license)
 
 ## Features
 
@@ -309,3 +310,12 @@ Bug reports, ideas and pull requests are welcome.
 
 Never commit `.env` files, API keys or real school data. The workbooks in `samples/` are safe to
 use in bug reports.
+
+## License
+
+Copyright (C) 2026 Rayen Ben Fathallah
+
+Scholē is free software, licensed under the
+[GNU Affero General Public License v3.0](LICENSE) only. If you distribute a modified version, or
+let people use one over a network, you must offer those users its source code under the same
+license.
